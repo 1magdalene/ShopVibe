@@ -5,6 +5,9 @@ import viteLogo from './assets/vite.svg'
 import './App.css'
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
 import Home from './pages/Home'
+import About from './pages/About'
+import Contact from './pages/Contact'
+import Register from './pages/Register'
 
 
 function App() {
@@ -14,15 +17,16 @@ function App() {
     <div>
 
       <nav>
-      <link>Home</link>
-      <link>About</link>
-      <link>Contact</link>
+      <link to="/">Home</link>
+      <link to="/about">About</link>
+      <link to="/contact">Contact</link>
       </nav>
 
       <Routes>
-        <Route path="/home" element={<Home />} />
+        <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<Contact />} />
+        <Route path="/register" element={<Register />} />
       </Routes>
 
     </div>
